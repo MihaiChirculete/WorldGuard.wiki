@@ -54,6 +54,20 @@ To do this, you can enable the "use" flag for the region. When "use" is set to t
 #### Toggle item drops
 To allow/disallow item dropping in a region, you can set the flag "item-drops" to true or false by using the command `/region flags set <region-name> item-drops true`.
 
+#### Prevent leaf decay
+If you are using various types of leaves for decorating regions of your server you might have noticed that if said leaves are not attached to wood they will eventually decay and despawn. WorldGuard provides a flag specifically for that issue.  
+
+To prevent leaf decay in a certain area use `/region flags set <region-name> allow-leaves-decay false`
+
+#### Monsters and animals related flags
+**IMPORTANT: Since mobs are not supported by PocketMine-MP itself, you will have to install a mob plugin for this functionality to work! WorldGuard was tested to work with [PureEntitiesX](https://poggit.pmmp.io/p/PureEntitiesX/0.6.2) but can work with other plugins as well if the implementation is not too different.**
+
+- Allowing/preventing animals from taking damage inside a region: `/rg flags set <region-name> allow-damage-animals true/false` (this flag was tested with [PureEntitiesX](https://poggit.pmmp.io/p/PureEntitiesX/0.6.2) but should work with other plugins too as long as the mob's classname contains the word 'animal')
+
+- Allowing/preventing monsters from taking damage inside a region: `/rg flags set <region-name> allow-damage-monsters true/false` (this flag was tested with [PureEntitiesX](https://poggit.pmmp.io/p/PureEntitiesX/0.6.2) but should work with other plugins too as long as the mob's classname contains the word 'monster')
+
+- Allowing/preventing creature spawning inside region: `/rg flags set <region-name> allow-creature-spawning true/false`; Note that this will enable/disable all types of creatures spawning, meaning that you can't disable the spawning of monsters without also disabling the spawning of animals (**THIS FLAG ONLY WORKS WITH [PureEntitiesX](https://poggit.pmmp.io/p/PureEntitiesX/0.6.2)**)
+
 #### Disable explosion
 To disable explosion in a region, set the flag "explosion" to false. You can set it to true if you want to enable it.
 
