@@ -54,10 +54,19 @@ To do this, you can enable the "use" flag for the region. When "use" is set to t
 #### Toggle item drops
 To allow/disallow item dropping in a region, you can set the flag "item-drops" to true or false by using the command `/region flags set <region-name> item-drops true`.
 
+#### Toggle eating
+To allow/disallow eating in a region, you can set the flag "eat" to true or false by using `/rg flags set <region-name> eat true/false`.
+
 #### Prevent leaf decay
 If you are using various types of leaves for decorating regions of your server you might have noticed that if said leaves are not attached to wood they will eventually decay and despawn. WorldGuard provides a flag specifically for that issue.  
 
 To prevent leaf decay in a certain area use `/region flags set <region-name> allow-leaves-decay false`
+
+#### Prevent plant growth
+If you want to stop plants from growing (i.e freeze crops in their current state, prevent grass growth, etc.) you can use the 'allow-plant-growth' flag like this: `/rg flags set <region-name> allow-plant-growth false`
+
+#### Prevent block spreading
+If you want to stop blocks like Mycelium or Grass from spreading to other blocks you can use the 'allow-spreading' flag like this: `/rg flags set <region-name> allow-spreading false`
 
 #### Monsters and animals related flags
 **IMPORTANT: Since mobs are not supported by PocketMine-MP itself, you will have to install a mob plugin for this functionality to work! WorldGuard was tested to work with [PureEntitiesX](https://poggit.pmmp.io/p/PureEntitiesX/0.6.2) but can work with other plugins as well if the implementation is not too different.**
