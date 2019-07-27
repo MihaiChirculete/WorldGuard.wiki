@@ -103,7 +103,7 @@ To disable explosion in a region, set the flag "explosion" to false. You can set
 Want to create a VIP store that only vips can access? You can do just that by combining the flag 'allowed-enter' and the permission `worldguard.enter.<REGION_NAME>` like this:  
 
 Let's assume that our region is called "vip_shop", in that case we would do the following to only allow VIPs to enter:
-`/rg flags set vip_shop allowed-enter false' and then add the 'worldguard.enter.vip_shop' to the VIP group or to the user that you wish to access the shop.  
+`/rg flags set vip_shop allowed-enter false` and then add the 'worldguard.enter.vip_shop' permission to the VIP group or to the user that you wish to access the shop.  
 
 Similarily you could prevent a certain group from leaving a region using the 'allowed-leave' and the permission `worldguard.leave.<REGION_NAME>`.
 
