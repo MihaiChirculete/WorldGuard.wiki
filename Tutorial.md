@@ -91,7 +91,7 @@ To disable explosion in a region, set the flag "explosion" to false. You can set
 * * 1 => Flight mode enabled.
 * * 2 => Flight mode disabled.
 * * 3 => Flight mode enabled, but is disabled once the player leaves the region.
-* **enderpearl**: Allow/disallow use of ender parks (true/false).
+* **enderpearl**: Allow/disallow use of ender pearls (true/false).
 * **send-chat**: Allow/disallow players to chat (true/false).
 * **receive-chat**: Allow/disallow players from receiving chat (true/false).
 * **game-mode**: Set a region's game-mode. (0, 1, 2, 3).
