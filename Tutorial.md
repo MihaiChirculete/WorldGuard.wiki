@@ -5,7 +5,15 @@ WorldGuard lets you and players guard areas of land against griefers and undesir
 
 **Command:** "/region"
 
-**Permission:** ` worldguard.create`, `worldguard.modify`, `worldguard.delete`
+**Permissions:** ` worldguard.create`, `worldguard.modify`, `worldguard.delete`
+
+**Permissions related to flags:**   
+`worldguard.edit.<REGION_NAME>`: allows editing of blocks in region called <REGION_NAME>  
+`worldguard.eat.<REGION_NAME>`: allows eating in region called <REGION_NAME>  
+`worldguard.break.<REGION_NAME>`: allows breaking of blocks in region called <REGION_NAME>  
+`worldguard.place.<REGION_NAME>`: allows placing of blocks in region called <REGION_NAME>  
+`worldguard.leave.<REGION_NAME>`: allows leaving region called <REGION_NAME>  
+`worldguard.enter.<REGION_NAME>`: allows entering region called <REGION_NAME>  
 
 **Alias:** "/rg"
 
