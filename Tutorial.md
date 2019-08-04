@@ -3,7 +3,8 @@ Here you'll find how you can make use of this feature-rich plugin.
 
 WorldGuard lets you and players guard areas of land against griefers and undesirables, as well as tweak and disable various gameplay features of Minecraft (PocketMine in general).
 
-**Command:** "/region"
+**Command:** "/region"  
+**Alias:** "/rg"  
 
 **Permissions:** ` worldguard.create`, `worldguard.modify`, `worldguard.delete`
 
@@ -14,8 +15,6 @@ WorldGuard lets you and players guard areas of land against griefers and undesir
 `worldguard.place.<REGION_NAME>`: allows placing of blocks in region called <REGION_NAME>  
 `worldguard.leave.<REGION_NAME>`: allows leaving region called <REGION_NAME>  
 `worldguard.enter.<REGION_NAME>`: allows entering region called <REGION_NAME>  
-
-**Alias:** "/rg"
 
 ### Creating a region
 If you aren't OP on your server, you must find a way to give yourself the permission: `worldguard.create`. This can be done through permission-management plugins such as PurePerms.
