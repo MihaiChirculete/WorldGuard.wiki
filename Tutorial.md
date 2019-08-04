@@ -10,11 +10,12 @@ WorldGuard lets you and players guard areas of land against griefers and undesir
 
 **Permissions related to flags:**   
 `worldguard.edit.<REGION_NAME>`: allows editing of blocks in region called <REGION_NAME>  
-`worldguard.eat.<REGION_NAME>`: allows eating in region called <REGION_NAME>  
 `worldguard.break.<REGION_NAME>`: allows breaking of blocks in region called <REGION_NAME>  
 `worldguard.place.<REGION_NAME>`: allows placing of blocks in region called <REGION_NAME>  
 `worldguard.leave.<REGION_NAME>`: allows leaving region called <REGION_NAME>  
 `worldguard.enter.<REGION_NAME>`: allows entering region called <REGION_NAME>  
+`worldguard.eat.<REGION_NAME>`: allows eating in region called <REGION_NAME>  
+`worldguard.drop.<REGION_NAME>`: allows dropping items in region called <REGION_NAME>  
 
 ### Creating a region
 If you aren't OP on your server, you must find a way to give yourself the permission: `worldguard.create`. This can be done through permission-management plugins such as PurePerms.
