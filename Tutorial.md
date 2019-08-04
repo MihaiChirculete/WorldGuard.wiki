@@ -8,7 +8,8 @@ WorldGuard lets you and players guard areas of land against griefers and undesir
 
 **Permissions:** ` worldguard.create`, `worldguard.modify`, `worldguard.delete`
 
-**Permissions related to flags:**   
+**Permissions related to flags:**  
+(IMPORTANT NOTE: players that have those permissions will bypass flags related to them!)
 `worldguard.edit.<REGION_NAME>`: allows editing of blocks in region called <REGION_NAME>  
 `worldguard.break.<REGION_NAME>`: allows breaking of blocks in region called <REGION_NAME>  
 `worldguard.place.<REGION_NAME>`: allows placing of blocks in region called <REGION_NAME>  
