@@ -38,7 +38,7 @@ Now that you've created your region, you would want to manage it. There are many
 You can disable Player v. Player damage by using the command `/region flags set <region-name> pvp false`. You can re-enable pvp by using `/region flags set <region-name> pvp true`.
 
 #### Toggle Terrain Modification (Block breaking, Block placing, ...etc)
-To deny players from modifying a certain region, you can disable the "editable" flag by using the command `/region flag set <region-name> editable false`.
+Block breaking/placing and interaction with the environment is by default disabled. To bypass this add permissions to the group/user that you wish to be able to bypass such protection.
 
 #### Region-based effects
 To give a player effects when they join a region, use `/region flags set <region-name> effects <effect-id> <effect-amplifier>`. The effect duration is infinity and is gone once the player quits the region. To give player speed 2 and jump 3 on joining a region, you can use...
