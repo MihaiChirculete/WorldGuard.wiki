@@ -86,15 +86,6 @@ If you want to stop plants from growing (i.e freeze crops in their current state
 #### Prevent block spreading
 If you want to stop blocks like Mycelium or Grass from spreading to other blocks you can use the 'allow-spreading' flag like this: `/rg flags set <region-name> allow-spreading false`
 
-#### Monsters and animals related flags
-**IMPORTANT: Since mobs are not supported by PocketMine-MP itself, you will have to install a mob plugin for this functionality to work! WorldGuard was tested to work with [PureEntitiesX](https://poggit.pmmp.io/p/PureEntitiesX/0.6.2) but can work with other plugins as well if the implementation is not too different.**
-
-- Allowing/preventing animals from taking damage inside a region: `/rg flags set <region-name> allow-damage-animals true/false` (this flag was tested with [PureEntitiesX](https://poggit.pmmp.io/p/PureEntitiesX/0.6.2) but should work with other plugins too as long as the mob's classname contains the word 'animal')
-
-- Allowing/preventing monsters from taking damage inside a region: `/rg flags set <region-name> allow-damage-monsters true/false` (this flag was tested with [PureEntitiesX](https://poggit.pmmp.io/p/PureEntitiesX/0.6.2) but should work with other plugins too as long as the mob's classname contains the word 'monster')
-
-- Allowing/preventing creature spawning inside region: `/rg flags set <region-name> allow-creature-spawning true/false`; Note that this will enable/disable all types of creatures spawning, meaning that you can't disable the spawning of monsters without also disabling the spawning of animals (**THIS FLAG ONLY WORKS WITH [PureEntitiesX](https://poggit.pmmp.io/p/PureEntitiesX/0.6.2)**)
-
 #### Disable explosion
 To disable explosion in a region, set the flag "explosion" to false. You can set it to true if you want to enable it.
 
