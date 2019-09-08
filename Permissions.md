@@ -1,5 +1,5 @@
 # So here is a complete list of permissions and what they do
- worldguard.create: Allows creation of regions   
+  `worldguard.create`: Allows creation of regions   
   `worldguard.modify`: Allows changes to a region   
   `worldguard.delete`: Allows deletion of a region   
   `worldguard.enter.<REGION_NAME>`: Allows entering region `<REGION_NAME>`   
