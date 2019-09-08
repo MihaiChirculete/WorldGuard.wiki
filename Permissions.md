@@ -1,0 +1,1 @@
+# So here is a complete list of permissions and what they do
