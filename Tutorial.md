@@ -17,6 +17,12 @@ WorldGuard lets you and players guard areas of land against griefers and undesir
 `worldguard.enter.<REGION_NAME>`: allows entering region called <REGION_NAME>  
 `worldguard.eat.<REGION_NAME>`: allows eating in region called <REGION_NAME>  
 `worldguard.drop.<REGION_NAME>`: allows dropping items in region called <REGION_NAME>  
+`worldguard.usechest.<REGION_NAME>`: allows use of chests in region called <REGION_NAME>  
+`worldguard.usechestender.<REGION_NAME>`: allows use of ender chests in region called <REGION_NAME>  
+`worldguard.enchantingtable.<REGION_NAME>`: allows use of enchanting tables in region called <REGION_NAME>  
+`worldguard.usedoors.<REGION_NAME>`: allows use of doors in region called <REGION_NAME>  
+`worldguard.usegates.<REGION_NAME>`: allows use of gates in region called <REGION_NAME>  
+`worldguard.usetrapdoors.<REGION_NAME>`: allows use of trapdoors in region called <REGION_NAME>  
 
 ### Creating a region
 If you aren't OP on your server, you must find a way to give yourself the permission: `worldguard.create`. This can be done through permission-management plugins such as PurePerms.
@@ -40,6 +46,9 @@ To give a player effects when they join a region, use `/region flags set <region
 `/region flags set <region-name> effects 1 2`,
 
 `/region flags set <region-name> effects 8 3`
+
+#### Creating subregions
+To create a subregion simply create a region within another and set it's priority flag using `/region flags set <region-name> priority <value>` where the value is a number. Higher values mean higher priorities and the default value is 0. If 2 regions have the same priority, the first one created will be used.
 
 #### Blocking specific commands
 You can block specific commands in specific regions by using the command `/region flags set <region-name> blocked-cmds <command>`. Example to block command `/give` and `/op` in a region:
