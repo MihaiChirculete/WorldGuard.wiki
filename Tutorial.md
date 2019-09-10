@@ -84,7 +84,10 @@ To prevent leaf decay in a certain area use `/region flags set <region-name> all
 If you want to stop plants from growing (i.e freeze crops in their current state, prevent grass growth, etc.) you can use the 'allow-plant-growth' flag like this: `/rg flags set <region-name> allow-plant-growth false`
 
 #### Prevent block spreading
-If you want to stop blocks like Mycelium or Grass from spreading to other blocks you can use the 'allow-spreading' flag like this: `/rg flags set <region-name> allow-spreading false`
+If you want to stop blocks like Mycelium or Grass from spreading to other blocks you can use the 'allow-spreading' flag like this: `/rg flags set <region-name> allow-spreading false`  
+
+#### Prevent burning of blocks
+If you want to stop blocks from burning away set the `allow-block-burn` flag to false.
 
 #### Disable explosion
 To disable explosion in a region, set the flag "explosion" to false. You can set it to true if you want to enable it.
