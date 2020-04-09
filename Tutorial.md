@@ -3,8 +3,8 @@ Here you'll find how you can make use of this feature-rich plugin.
 
 WorldGuard lets you and players guard areas of land against griefers and undesirables, as well as tweak and disable various gameplay features of Minecraft (PocketMine in general).
 
-**Command:** "/region"  
-**Alias:** "/rg"  
+**Command:** "/region, /worldguard"  
+**Alias:** "/rg, /wg"  
 
 **Permissions:** ` worldguard.create`, `worldguard.modify`, `worldguard.delete`
 
