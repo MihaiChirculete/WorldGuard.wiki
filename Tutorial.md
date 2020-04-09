@@ -6,39 +6,45 @@ WorldGuard lets you and players guard areas of land against griefers and undesir
 **Command:** "/region, /worldguard"  
 **Alias:** "/rg, /wg"  
 
-**Permissions:** ` worldguard.create`, `worldguard.modify`, `worldguard.delete`
-
-**Permissions related to flags:**  
-(IMPORTANT NOTE: players that have those permissions will bypass flags related to them!)
-`worldguard.edit.<REGION_NAME>`: allows editing of blocks in region called <REGION_NAME>  
-`worldguard.break.<REGION_NAME>`: allows breaking of blocks in region called <REGION_NAME>  
-`worldguard.place.<REGION_NAME>`: allows placing of blocks in region called <REGION_NAME>  
-`worldguard.leave.<REGION_NAME>`: allows leaving region called <REGION_NAME>  
-`worldguard.enter.<REGION_NAME>`: allows entering region called <REGION_NAME>  
-`worldguard.eat.<REGION_NAME>`: allows eating in region called <REGION_NAME>  
-`worldguard.drop.<REGION_NAME>`: allows dropping items in region called <REGION_NAME>  
-`worldguard.usechest.<REGION_NAME>`: allows use of chests in region called <REGION_NAME>  
-`worldguard.usechestender.<REGION_NAME>`: allows use of ender chests in region called <REGION_NAME>  
-`worldguard.enchantingtable.<REGION_NAME>`: allows use of enchanting tables in region called <REGION_NAME>  
-`worldguard.usedoors.<REGION_NAME>`: allows use of doors in region called <REGION_NAME>  
-`worldguard.usegates.<REGION_NAME>`: allows use of gates in region called <REGION_NAME>  
-`worldguard.usetrapdoors.<REGION_NAME>`: allows use of trapdoors in region called <REGION_NAME>  
+  `worldguard.create`: Allows creation of regions   
+  `worldguard.modify`: Allows changes to a region   
+  `worldguard.delete`: Allows deletion of a region   
+  `worldguard.enter.<REGION_NAME>`: Allows entering region `<REGION_NAME>`   
+  `worldguard.leave.<REGION_NAME>`: Allows leaving region `<REGION_NAME>`   
+  `worldguard.build-bypass.<REGION_NAME>`: Allows building in region `<REGION_NAME>`   
+  `worldguard.break-bypass.<REGION_NAME>`: Allows block breaking in region `<REGION_NAME>`   
+  `worldguard.edit.<REGION_NAME>`: Allows editing in region `<REGION_NAME>` (using a hoe on dirt for example is considering editing)   
+  `worldguard.eat`: Allows player to bypass the `eat` flag   
+  `worldguard.drop`: Allows player to bypass the `drop` flag   
+  `worldguard.usechest.<REGION_NAME>`: Allows use of chests in region `<REGION_NAME>`   
+  `worldguard.usechestender.<REGION_NAME>`: Allows use of ender chests in region `<REGION_NAME>`   
+  `worldguard.enchantingtable.<REGION_NAME>`: Allows use of enchanting tables in region `<REGION_NAME>`   
+  `worldguard.usedoors.<REGION_NAME>`: Allows use of doors in region `<REGION_NAME>`   
+  `worldguard.usegates.<REGION_NAME>`: Allows use of gates in region `<REGION_NAME>`   
+  `worldguard.usetrapdoors.<REGION_NAME>`: Allows use of trapdoors in region `<REGION_NAME>`   
+  `worldguard.usefurnaces.<REGION_NAME>`: Allows use of furnaces in region `<REGION_NAME>`   
+  `worldguard.useanvil.<REGION_NAME>:` Allows use of anvils in region `<REGION_NAME>`
+  `worldguard.usecraftingtable.<REGION_NAME>:` Allows use of crafting tables in region `<REGION_NAME>`
+  `worldguard.usenoteblock.<REGION_NAME>:` Allows use of noteblocks in region `<REGION_NAME>` 
+  `worldguard.bypass-cmd.<REGION_NAME>:` Allows using any commands in region `<REGION_NAME>` 
 
 ### Creating a region
-If you aren't OP on your server, you must find a way to give yourself the permission: `worldguard.create`. This can be done through permission-management plugins such as PurePerms.
+Be sure that you are an OP on your server, or the permission `worldguard.create`. This can be done through permission-management plugins such as PurePerms.
 
 Command: `/region create <region-name>`
 
-Now you will have to select two points to create the region. The region is specified as the area between the two points (cube/cuboid). Congratulations, you've created your first region! You can create as many regions as you like.
+Now you will have to select two points to create the region. The region is specified as the area between the two points (cube/cuboid). Congratulations, you've created your first region! You can create as many as you like!
 
 ### Managing a region
-Now that you've created your region, you would want to manage it. There are many flags you can play with, for this. You can get a list of region flags using the command `/region flags get <region-name>`.
+Now that you've created your region, you will want to customize it. There are many flags you can play with for this. You can get a list of region flags using the command `/region flags get <region-name>`.
 
 #### Toggle PvP
-You can disable Player v. Player damage by using the command `/region flags set <region-name> pvp false`. You can re-enable pvp by using `/region flags set <region-name> pvp true`.
+You can disable PvP in a region by using the command `/region flags set <region-name> pvp false`. You can re-enable pvp by using `/region flags set <region-name> pvp true`.
 
 #### Toggle Terrain Modification (Block breaking, Block placing, ...etc)
-Block breaking/placing and interaction with the environment is by default disabled. To bypass this add permissions to the group/user that you wish to be able to bypass such protection.
+Block breaking/placing and interaction with the environment is by default disabled when you create a new region.
+You can enable it by using `/region flags set <region-name> block-break true` and `/region flags set <region-name> block-place true`
+If you only want certain people to be able to build, you can use the permissions listed above to bypass the flag.
 
 #### Region-based effects
 To give a player effects when they join a region, use `/region flags set <region-name> effects <effect-id> <effect-amplifier>`. The effect duration is infinity and is gone once the player quits the region. To give player speed 2 and jump 3 on joining a region, you can use...
@@ -46,6 +52,14 @@ To give a player effects when they join a region, use `/region flags set <region
 `/region flags set <region-name> effects 1 2`,
 
 `/region flags set <region-name> effects 8 3`
+
+#### Creating Global regions
+To create a Global region for your current world, you can run the command '/rg create global'.
+This will create a global region for your world named "global.<world_name>". By default, like usual, the world
+will have building disabled globally. You can re-enable building just like you do in other regions, by using the command '/region flag set global.<world_name> block-break true' and '/region flag set global.<world_name> block-place true'.
+
+#### Creating Extended regions.
+You can create extended regions, which will create a region that protects from the bottom of your world, all the way to the top. To create an extended region, run the command '/region create <region_name> extended'. Right-click the two corners which you'd like to protect, and you will now have a region that extends the entire vertical length of your world!
 
 #### Creating subregions
 To create a subregion simply create a region within another and set it's priority flag using `/region flags set <region-name> priority <value>` where the value is a number. Higher values mean higher priorities and the default value is 0. If 2 regions have the same priority, the first one created will be used.
