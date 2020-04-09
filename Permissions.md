@@ -16,7 +16,8 @@
   `worldguard.usegates.<REGION_NAME>`: Allows use of gates in region `<REGION_NAME>`   
   `worldguard.usetrapdoors.<REGION_NAME>`: Allows use of trapdoors in region `<REGION_NAME>`   
   `worldguard.usefurnaces.<REGION_NAME>`: Allows use of furnaces in region `<REGION_NAME>`   
-  `worldguard.useanvil.<REGION_NAME>:` Allows use of anvils in region `<REGION_NAME>`
-  `worldguard.usecraftingtable.<REGION_NAME>:` Allows use of crafting tables in region `<REGION_NAME>`
-  `worldguard.usenoteblock.<REGION_NAME>:` Allows use of noteblocks in region `<REGION_NAME>`
+  `worldguard.useanvil.<REGION_NAME>:` Allows use of anvils in region `<REGION_NAME>`   
+  `worldguard.usecraftingtable.<REGION_NAME>:` Allows use of crafting tables in region `<REGION_NAME>`   
+  `worldguard.usenoteblock.<REGION_NAME>:` Allows use of noteblocks in region `<REGION_NAME>`   
+  `worldguard.bypass-cmd.<REGION_NAME>:` Allows using any commands in region `<REGION_NAME>`   
 
