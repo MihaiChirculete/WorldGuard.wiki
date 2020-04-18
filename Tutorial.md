@@ -89,6 +89,9 @@ To allow/disallow item dropping in a region, you can set the flag "item-drops" t
 #### Toggle eating
 To allow/disallow eating in a region, you can set the flag "eat" to true or false by using `/rg flags set <region-name> eat true/false`.
 
+#### Toggle flowing
+To allow/disallow water/lava flow in a region, you can set the flag "glow" to true or false by using '/rg flags set <region-name> flow true/false'.
+
 #### Prevent leaf decay
 If you are using various types of leaves for decorating regions of your server you might have noticed that if said leaves are not attached to wood they will eventually decay and despawn. WorldGuard provides a flag specifically for that issue.  
 
@@ -107,11 +110,12 @@ If you want to stop blocks from burning away set the `allow-block-burn` flag to 
 To disable explosion in a region, set the flag "explosion" to false. You can set it to true if you want to enable it.
 
 #### More Flags
+* **deny-msg**: Remove the "You cannot do <action> in this region." message from a region.
 * **notify-enter**: Send a message when player enters a region. Usage: `/region flags set <region-name> notify-enter Hello, you have entered this region.`
 * **notify-leave**: Send a message when player leaves a region. Usage: `/region flags set <region-name> notify-leave Hello, you have left this region.`
 * **allowed-enter**: Allow/disallow players from entering a region. Set this flag to true or false.
 * **allowed-leave**: Allow/disallow players from leaving a region. Set this flag to true or false.
-* **whitelist**: Add player to whitelist. Usage: `/region flags set <region-name> whitelist muqsitrayyanxo`
+* **whitelist**: Add player to whitelist. Usage: `/region flags set <region-name> whitelist Steve`
 * **fly-mode:** Let players fly in the region
 * * 0 => Shows vanilla behaviour.
 * * 1 => Flight mode enabled.
