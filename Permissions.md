@@ -8,7 +8,7 @@
   `worldguard.build-bypass.<REGION_NAME>`: Allows building in region `<REGION_NAME>`   
   `worldguard.break-bypass.<REGION_NAME>`: Allows block breaking in region `<REGION_NAME>`   
   `worldguard.edit.<REGION_NAME>`: Allows editing in region `<REGION_NAME>` (using a hoe on dirt for example is considering editing)   
-  `worldguard.eat`: Allows player to bypass the `eat` flag   
+  `worldguard.eat`: Allows player to bypass the `eat` flag
   `worldguard.drop`: Allows player to bypass the `drop` flag   
   `worldguard.usechest.<REGION_NAME>`: Allows use of chests in region `<REGION_NAME>`   
   `worldguard.usechestender.<REGION_NAME>`: Allows use of ender chests in region `<REGION_NAME>`   
@@ -20,5 +20,6 @@
   `worldguard.useanvil.<REGION_NAME>:` Allows use of anvils in region `<REGION_NAME>`   
   `worldguard.usecraftingtable.<REGION_NAME>:` Allows use of crafting tables in region `<REGION_NAME>`   
   `worldguard.usenoteblock.<REGION_NAME>:` Allows use of noteblocks in region `<REGION_NAME>`   
-  `worldguard.bypass-cmd.<REGION_NAME>:` Allows using any commands in region `<REGION_NAME>`   
+  `worldguard.bypass-cmd.<REGION_NAME>:` Allows using any commands in region `<REGION_NAME>`
+  `worldguard.bypass.fly.<REGION_NAME>:` Allows player to bypass fly restrictions in region `<REGION_NAME>`
 
