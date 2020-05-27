@@ -6,7 +6,8 @@ WorldGuard lets you and players guard areas of land against griefers and undesir
 **Command:** "/region, /worldguard"  
 **Alias:** "/rg, /wg"  
 
-### Permission and there functionality (Please change `<REGION_NAME>` to your regions name without < and >):
+### Permission and there functionality 
+>###(Please change `<REGION_NAME>` to your regions name without < and >):
 
 #### Permission for creating and modifying an region
   `worldguard.create`: Allows creation of regions   
