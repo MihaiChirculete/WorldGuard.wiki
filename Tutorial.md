@@ -144,6 +144,7 @@ To disable explosion in a region, set the flag "explosion" to false. You can set
 * * 2 => Adventure mode
 * * 3 => Spectator mode
 * **sleep**: Allow or block players from entering beds (true/false).
+
 #### Reset a flag of a region to default value.
 `/region flags reset <region-name> <flag>`
 
