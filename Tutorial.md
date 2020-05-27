@@ -6,7 +6,7 @@ WorldGuard lets you and players guard areas of land against griefers and undesir
 **Command:** "/region, /worldguard"  
 **Alias:** "/rg, /wg"  
 
-### Permission and there functionality (Please change `<REGION_NAME>` to your regions name without < and >) :
+### Permission and there functionality (Please change `<REGION_NAME>` to your regions name without < and >):
 
 #### Permission for creating and modifying an region
   `worldguard.create`: Allows creation of regions   
@@ -39,7 +39,7 @@ WorldGuard lets you and players guard areas of land against griefers and undesir
   `worldguard.bypass-cmd.<REGION_NAME>:` Allows using any commands in region `<REGION_NAME>`
   `worldguard.bypass.gamemode<REGION_NAME>:` Allows to bypassing the gamemode in region `<REGION_NAME>`
 
-### Commands for create an region and modify flags in regions  (Please change `<REGION_NAME>` to your regions name without < and >) :
+### Commands for create an region and modify flags in regions:
 
 #### Creating a region
 Be sure that you are an OP on your server, or the permission `worldguard.create`. This can be done through permission-management plugins such as PurePerms.
