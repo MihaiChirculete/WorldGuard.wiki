@@ -6,14 +6,14 @@ WorldGuard lets you and players guard areas of land against griefers and undesir
 **Command:** "/region, /worldguard"  
 **Alias:** "/rg, /wg"  
 
-#### Permission and there functionality (Please change `<REGION_NAME>` to your regions name without < and >) :
+# Permission and there functionality (Please change `<REGION_NAME>` to your regions name without < and >) :
 
-## Permission for creating and modifying an region
+#### Permission for creating and modifying an region
   `worldguard.create`: Allows creation of regions   
   `worldguard.modify`: Allows changes to a region   
   `worldguard.delete`: Allows deletion of a region   
 
-## Permission for regions: 
+#### Permission for regions: 
   `worldguard.enter.<REGION_NAME>`: Allows entering region `<REGION_NAME>`   
   `worldguard.leave.<REGION_NAME>`: Allows leaving region `<REGION_NAME>`   
   `worldguard.edit.<REGION_NAME>`: Allows editing in region `<REGION_NAME>` (using a hoe on dirt for example is considering editing)   
@@ -33,12 +33,13 @@ WorldGuard lets you and players guard areas of land against griefers and undesir
   `worldguard.usebrewingstand.<REGION_NAME>:` Allows use of brewingstands in region `<REGION_NAME>`
   `worldguard.usebeacons.<REGION_NAME>:` Allows use of beacons in region `<REGION_NAME>` 
 
-## Permission for bypassing in regions:
+#### Permission for bypassing in regions:
   `worldguard.build-bypass.<REGION_NAME>`: Allows building in region `<REGION_NAME>`   
   `worldguard.break-bypass.<REGION_NAME>`: Allows block breaking in region `<REGION_NAME>`
   `worldguard.bypass-cmd.<REGION_NAME>:` Allows using any commands in region `<REGION_NAME>`
   `worldguard.bypass.gamemode<REGION_NAME>:` Allows to bypassing the gamemode in region `<REGION_NAME>`
 
+# Commands for create an region and modify flags in regions  (Please change `<REGION_NAME>` to your regions name without < and >) :
 
 ### Creating a region
 Be sure that you are an OP on your server, or the permission `worldguard.create`. This can be done through permission-management plugins such as PurePerms.
