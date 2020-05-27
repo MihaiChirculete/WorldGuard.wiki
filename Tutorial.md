@@ -40,7 +40,9 @@ WorldGuard lets you and players guard areas of land against griefers and undesir
   `worldguard.bypass-cmd.<REGION_NAME>:` Allows using any commands in region `<REGION_NAME>`
   `worldguard.bypass.gamemode<REGION_NAME>:` Allows to bypassing the gamemode in region `<REGION_NAME>`
 
-### Commands for create an region and modify flags in regions:
+## Commands for create an region and modify flags in regions:
+
+### Creating an region:
 
 #### Creating a region
 Be sure that you are an OP on your server, or the permission `worldguard.create`. This can be done through permission-management plugins such as PurePerms.
@@ -60,7 +62,7 @@ To create a subregion simply create a region within another and set it's priorit
 #### Creating Extended regions.
 You can create extended regions, which will create a region that protects from the bottom of your world, all the way to the top. To create an extended region, run the command '/region create <region_name> extended'. Right-click the two corners which you'd like to protect, and you will now have a region that extends the entire vertical length of your world!
 
-### Managing a region
+### Managing a region:
 Now that you've created your region, you will want to customize it. There are many flags you can play with for this. You can get a list of region flags using the command `/region flags get <region-name>`.
 
 #### Region-based effects
