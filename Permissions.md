@@ -1,6 +1,8 @@
 # Permission and there functionality 
 >(Please change _<REGION_NAME>_ to your regions name without < and >):
 
+#### Permission for the User Interface
+  `worldguard.ui`: Permission to use the GUI with /wg
 
 #### Permission for creating and modifying an region
   `worldguard.create`: Allows creation of regions   
