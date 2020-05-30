@@ -9,6 +9,9 @@ WorldGuard lets you and players guard areas of land against griefers and undesir
 ## Permission and their functionality 
 >(Please change `<REGION_NAME>` to your regions name without < and >):
 
+#### Permission for the User Interface
+  `worldguard.ui`: Permission to use the GUI with /wg
+
 #### Permission for creating and modifying an region
   `worldguard.create`: Allows creation of regions   
   `worldguard.modify`: Allows changes to a region   
