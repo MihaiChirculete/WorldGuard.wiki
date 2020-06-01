@@ -108,6 +108,9 @@ To allow/disallow item dropping in a region, you can set the flag "item-drops" t
 #### Toggle eating
 To allow/disallow eating in a region, you can set the flag "eat" to true or false by using `/rg flags set <region-name> eat true/false`.
 
+#### Toggle eating
+To enable/disable no hunger in a region, you can set the flag "nohunger" to true or false by using `/rg flags set <region-name> nohunger true/false`.
+
 #### Toggle flowing
 To allow/disallow water/lava flow in a region, you can set the flag "glow" to true or false by using '/rg flags set <region-name> flow true/false'.
 
