@@ -33,9 +33,9 @@ WorldGuard lets you and players guard areas of land against griefers and undesir
   `worldguard.useanvil.<REGION_NAME>:` Allows use of anvils in region `<REGION_NAME>`    
   `worldguard.usecraftingtable.<REGION_NAME>:` Allows use of crafting tables in region `<REGION_NAME>`    
   `worldguard.usenoteblock.<REGION_NAME>:` Allows use of noteblocks in region `<REGION_NAME>`    
-  `worldguard.usecauldron.<REGION_NAME>:` Allows use of cauldrons in region `<REGION_NAME>`
-  `worldguard.usebrewingstand.<REGION_NAME>:` Allows use of brewingstands in region `<REGION_NAME>`
-  `worldguard.usebeacons.<REGION_NAME>:` Allows use of beacons in region `<REGION_NAME>` 
+  `worldguard.usecauldron.<REGION_NAME>:` Allows use of cauldrons in region `<REGION_NAME>`    
+  `worldguard.usebrewingstand.<REGION_NAME>:` Allows use of brewingstands in region `<REGION_NAME>`    
+  `worldguard.usebeacons.<REGION_NAME>:` Allows use of beacons in region `<REGION_NAME>`    
 
 #### Permission for bypassing in regions:
   `worldguard.build-bypass.<REGION_NAME>`: Allows building in region `<REGION_NAME>`   
