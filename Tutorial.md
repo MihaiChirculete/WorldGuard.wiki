@@ -99,6 +99,16 @@ You can allow usage of certain commands in a specific region by using the comman
 
 This will allow the use of `/give` and `/op` only, in `<region-name>`. No other commands can be used other than these.
 
+#### Add commands, if leaving or enterin an region
+
+You could add an command, if a player will leaving, or entering an `<region-name>`.
+
+For execute an Command at entering an `<region-name>`.
+/rg flag set <region> console-cmd-on-enter /give
+
+For execute an Command at leaving an `<region-name>`.
+/rg flag set <region> console-cmd-on-leave /give
+
 #### Enable opening doors, trapdoors, chests, hoppers etc.
 To do this, you can enable the "use" flag for the region. When "use" is set to true, players will be able to interact with such blocks.
 
@@ -108,8 +118,8 @@ To allow/disallow item dropping in a region, you can set the flag "item-drops" t
 #### Toggle eating
 To allow/disallow eating in a region, you can set the flag "eat" to true or false by using `/rg flags set <region-name> eat true/false`.
 
-#### Toggle eating
-To enable/disable no hunger in a region, you can set the flag "nohunger" to true or false by using `/rg flags set <region-name> nohunger true/false`.
+#### Toggle hunger
+To enable/disable hunger in a region, you can set the flag "hunger" to true or false by using `/rg flags set <region-name> hunger true/false`.
 
 #### Toggle flowing
 To allow/disallow water/lava flow in a region, you can set the flag "glow" to true or false by using '/rg flags set <region-name> flow true/false'.
