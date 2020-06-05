@@ -103,11 +103,11 @@ This will allow the use of `/give` and `/op` only, in `<region-name>`. No other 
 
 You could add an command, if a player will leaving, or entering an `<region-name>`.
 
-For execute an Command at entering an `<region-name>`.
-/rg flag set <region> console-cmd-on-enter /give
+For execute an Command at entering an `<region-name>`. (The added command doesn't need `/`) 
+/rg flag set <region> console-cmd-on-enter give
 
-For execute an Command at leaving an `<region-name>`.
-/rg flag set <region> console-cmd-on-leave /give
+For execute an Command at leaving an `<region-name>`. (The added command doesn't need `/`) 
+/rg flag set <region> console-cmd-on-leave give
 
 #### Enable opening doors, trapdoors, chests, hoppers etc.
 To do this, you can enable the "use" flag for the region. When "use" is set to true, players will be able to interact with such blocks.
