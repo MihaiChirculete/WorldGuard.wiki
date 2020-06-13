@@ -35,7 +35,9 @@ WorldGuard lets you and players guard areas of land against griefers and undesir
   `worldguard.usenoteblock.<REGION_NAME>:` Allows use of noteblocks in region `<REGION_NAME>`    
   `worldguard.usecauldron.<REGION_NAME>:` Allows use of cauldrons in region `<REGION_NAME>`    
   `worldguard.usebrewingstand.<REGION_NAME>:` Allows use of brewingstands in region `<REGION_NAME>`    
-  `worldguard.usebeacons.<REGION_NAME>:` Allows use of beacons in region `<REGION_NAME>`    
+  `worldguard.usebeacons.<REGION_NAME>:` Allows use of beacons in region `<REGION_NAME>` 
+  `worldguard.usebutton.<REGION_NAME>:` Allows use buttons in region `<REGION_NAME>`
+  `worldguard.usepressureplate.<REGION_NAME>:` Allows use pressureplates in region `<REGION_NAME>`   
 
 #### Permission for bypassing in regions:
   `worldguard.build-bypass.<REGION_NAME>`: Allows building in region `<REGION_NAME>`   
