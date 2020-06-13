@@ -25,6 +25,7 @@ WorldGuard lets you and players guard areas of land against griefers and undesir
   `worldguard.drop.<REGION_NAME>`: Allows player to bypass the `drop` flag in region `<REGION_NAME>` 
   `worldguard.usechest.<REGION_NAME>`: Allows use of chests in region `<REGION_NAME>`   
   `worldguard.usechestender.<REGION_NAME>`: Allows use of ender chests in region `<REGION_NAME>`   
+  `worldguard.usetrappedchest.<REGION_NAME>`: Allows use of trapped chests in region `<REGION_NAME>`    
   `worldguard.enchantingtable.<REGION_NAME>`: Allows use of enchanting tables in region `<REGION_NAME>`   
   `worldguard.usedoors.<REGION_NAME>`: Allows use of doors in region `<REGION_NAME>`   
   `worldguard.usegates.<REGION_NAME>`: Allows use of gates in region `<REGION_NAME>`   
@@ -37,7 +38,7 @@ WorldGuard lets you and players guard areas of land against griefers and undesir
   `worldguard.usebrewingstand.<REGION_NAME>:` Allows use of brewingstands in region `<REGION_NAME>`    
   `worldguard.usebeacons.<REGION_NAME>:` Allows use of beacons in region `<REGION_NAME>` 
   `worldguard.usebutton.<REGION_NAME>:` Allows use buttons in region `<REGION_NAME>`
-  `worldguard.usepressureplate.<REGION_NAME>:` Allows use pressureplates in region `<REGION_NAME>`   
+  `worldguard.usepressureplate.<REGION_NAME>:` Allows use pressureplates in region `<REGION_NAME>`  
 
 #### Permission for bypassing in regions:
   `worldguard.build-bypass.<REGION_NAME>`: Allows building in region `<REGION_NAME>`   
