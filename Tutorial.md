@@ -110,7 +110,7 @@ This will allow the use of `/give` and `/op` only, in `<region-name>`. No other 
 
 You could add an command, if a player will leaving, or entering an `<region-name>`.
 
-For execute an Command at entering an `<region-name>`. (The added command doesn't need `/`) 
+For execute an Command at entering an `<region-name>`. (The added command doesn't need `/`)   
 `/rg flag set <region-name> console-cmd-on-enter give`   
 
 For owner's, the consol-cmd work also with players name, when you add `%player%` it would be execute for the player that enter the region.   
