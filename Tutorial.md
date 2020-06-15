@@ -106,15 +106,21 @@ You can allow usage of certain commands in a specific region by using the comman
 
 This will allow the use of `/give` and `/op` only, in `<region-name>`. No other commands can be used other than these.
 
-#### Add commands, if leaving or enterin an region
+#### Add commands, they would be executing by leaving or entering an region
 
 You could add an command, if a player will leaving, or entering an `<region-name>`.
 
 For execute an Command at entering an `<region-name>`. (The added command doesn't need `/`) 
 /rg flag set <region> console-cmd-on-enter give
 
+For owner's, the consol-cmd work also with players name, when you add `%player%` it would be execute for the player that enter the region.
+/rg flag set <region> console-cmd-on-enter give %player%
+
 For execute an Command at leaving an `<region-name>`. (The added command doesn't need `/`) 
 /rg flag set <region> console-cmd-on-leave give
+
+For owner's, the consol-cmd work also with players name, when you add `%player%` it would be execute for the player that enter the region.
+/rg flag set <region> console-cmd-on-leave give %player%
 
 #### Enable opening doors, trapdoors, chests, hoppers etc.
 To do this, you can enable the "use" flag for the region. When "use" is set to true, players will be able to interact with such blocks.
