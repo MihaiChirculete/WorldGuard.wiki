@@ -21,6 +21,8 @@ WorldGuard lets you and players guard areas of land against griefers and undesir
   `worldguard.enter.<REGION_NAME>`: Allows entering region `<REGION_NAME>`   
   `worldguard.leave.<REGION_NAME>`: Allows leaving region `<REGION_NAME>`   
   `worldguard.edit.<REGION_NAME>`: Allows editing in region `<REGION_NAME>` (using a hoe on dirt for example is considering editing)   
+  `worldguard.block-place.<REGION_NAME>` and `worldguard.place.<REGION_NAME>`: Allows player to places blocks in region  `<REGION_NAME>`  
+  `worldguard.block-break.<REGION_NAME>` and `worldguard.break.<REGION_NAME>`: Allows player to break blocks in region  `<REGION_NAME>`  
   `worldguard.eat.<REGION_NAME>`: Allows player to bypass the `eat` flag in region `<REGION_NAME>`  
   `worldguard.drop.<REGION_NAME>`: Allows player to bypass the `drop` flag in region `<REGION_NAME>` 
   `worldguard.usechest.<REGION_NAME>`: Allows use of chests in region `<REGION_NAME>`   
@@ -41,8 +43,8 @@ WorldGuard lets you and players guard areas of land against griefers and undesir
   `worldguard.usepressureplate.<REGION_NAME>:` Allows use pressureplates in region `<REGION_NAME>`  
 
 #### Permission for bypassing in regions:
-  `worldguard.build-bypass.<REGION_NAME>`: Allows building in region `<REGION_NAME>`   
-  `worldguard.break-bypass.<REGION_NAME>`: Allows block breaking in region `<REGION_NAME>`
+  `worldguard.build-bypass`: Allows building in all WG regions of an whole world.   
+  `worldguard.break-bypass.<REGION_NAME>`: Allows block breaking in all WG regions of an whole world.
   `worldguard.bypass-cmd.<REGION_NAME>:` Allows using any commands in region `<REGION_NAME>`
   `worldguard.bypass.gamemode<REGION_NAME>:` Allows to bypassing the gamemode in region `<REGION_NAME>`
 
