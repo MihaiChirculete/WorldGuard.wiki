@@ -21,8 +21,10 @@ WorldGuard lets you and players guard areas of land against griefers and undesir
   `worldguard.enter.<REGION_NAME>`: Allows entering region `<REGION_NAME>`   
   `worldguard.leave.<REGION_NAME>`: Allows leaving region `<REGION_NAME>`   
   `worldguard.edit.<REGION_NAME>`: Allows editing in region `<REGION_NAME>` (using a hoe on dirt for example is considering editing)   
-  `worldguard.block-place.<REGION_NAME>` and `worldguard.place.<REGION_NAME>`: Allows player to places blocks in region  `<REGION_NAME>`  
-  `worldguard.block-break.<REGION_NAME>` and `worldguard.break.<REGION_NAME>`: Allows player to break blocks in region  `<REGION_NAME>`  
+
+  `worldguard.block-place.<REGION_NAME>` and `worldguard.place.<REGION_NAME>`: Allows player to places blocks in region  `<REGION_NAME>` (This Permissions are the same, took one of these)  
+  `worldguard.block-break.<REGION_NAME>` and `worldguard.break.<REGION_NAME>`: Allows player to break blocks in region  `<REGION_NAME>` (This Permissions are the same, took one of these)  
+
   `worldguard.eat.<REGION_NAME>`: Allows player to bypass the `eat` flag in region `<REGION_NAME>`  
   `worldguard.drop.<REGION_NAME>`: Allows player to bypass the `drop` flag in region `<REGION_NAME>` 
   `worldguard.usechest.<REGION_NAME>`: Allows use of chests in region `<REGION_NAME>`   
