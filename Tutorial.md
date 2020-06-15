@@ -46,7 +46,7 @@ WorldGuard lets you and players guard areas of land against griefers and undesir
 
 #### Permission for bypassing in regions:
   `worldguard.build-bypass`: Allows building in all WG regions of an whole world.   
-  `worldguard.break-bypass.<REGION_NAME>`: Allows block breaking in all WG regions of an whole world.
+  `worldguard.break-bypass`: Allows block breaking in all WG regions of an whole world.
   `worldguard.bypass-cmd.<REGION_NAME>:` Allows using any commands in region `<REGION_NAME>`
   `worldguard.bypass.gamemode<REGION_NAME>:` Allows to bypassing the gamemode in region `<REGION_NAME>`
 
