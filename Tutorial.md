@@ -93,16 +93,16 @@ If you only want certain people to be able to build, you can use the permissions
 #### Blocking specific commands
 You can block specific commands in specific regions by using the command `/region flags set <region-name> blocked-cmds <command>`. Example to block command `/give` and `/op` in a region:
 
-`/region flags set <region-name> blocked-cmds /give`,
+`/region flags set <region-name> blocked-cmds /give`,   
 
-`/region flags set <region-name> blocked-cmds /op`
+`/region flags set <region-name> blocked-cmds /op`   
 
 #### Allow specific commands
 You can allow usage of certain commands in a specific region by using the command `/region flags set <region-name> allowed-cmds <command>`. Example to allow command `/give` and `/op` in a region:
 
-`/region flags set <region-name> allowed-cmds /give`,
+`/region flags set <region-name> allowed-cmds /give`,   
 
-`/region flags set <region-name> allowed-cmds /op`
+`/region flags set <region-name> allowed-cmds /op`   
 
 This will allow the use of `/give` and `/op` only, in `<region-name>`. No other commands can be used other than these.
 
@@ -111,16 +111,16 @@ This will allow the use of `/give` and `/op` only, in `<region-name>`. No other 
 You could add an command, if a player will leaving, or entering an `<region-name>`.
 
 For execute an Command at entering an `<region-name>`. (The added command doesn't need `/`) 
-/rg flag set <region> console-cmd-on-enter give
+`/rg flag set <region-name> console-cmd-on-enter give`   
 
 For owner's, the consol-cmd work also with players name, when you add `%player%` it would be execute for the player that enter the region.
-/rg flag set <region> console-cmd-on-enter give %player%
+`/rg flag set <region-name> console-cmd-on-enter give %player%`   
 
 For execute an Command at leaving an `<region-name>`. (The added command doesn't need `/`) 
-/rg flag set <region> console-cmd-on-leave give
+`/rg flag set <region-name> console-cmd-on-leave give`      
 
 For owner's, the consol-cmd work also with players name, when you add `%player%` it would be execute for the player that enter the region.
-/rg flag set <region> console-cmd-on-leave give %player%
+`/rg flag set <region-name> console-cmd-on-leave give %player%`   
 
 #### Enable opening doors, trapdoors, chests, hoppers etc.
 To do this, you can enable the "use" flag for the region. When "use" is set to true, players will be able to interact with such blocks.
