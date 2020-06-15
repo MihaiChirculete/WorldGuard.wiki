@@ -113,13 +113,13 @@ You could add an command, if a player will leaving, or entering an `<region-name
 For execute an Command at entering an `<region-name>`. (The added command doesn't need `/`) 
 `/rg flag set <region-name> console-cmd-on-enter give`   
 
-For owner's, the consol-cmd work also with players name, when you add `%player%` it would be execute for the player that enter the region.
+For owner's, the consol-cmd work also with players name, when you add `%player%` it would be execute for the player that enter the region.   
 `/rg flag set <region-name> console-cmd-on-enter give %player%`   
 
-For execute an Command at leaving an `<region-name>`. (The added command doesn't need `/`) 
-`/rg flag set <region-name> console-cmd-on-leave give`      
+For execute an Command at leaving an `<region-name>`. (The added command doesn't need `/`)   
+`/rg flag set <region-name> console-cmd-on-leave give`   
 
-For owner's, the consol-cmd work also with players name, when you add `%player%` it would be execute for the player that enter the region.
+For owner's, the consol-cmd work also with players name, when you add `%player%` it would be execute for the player that enter the region.   
 `/rg flag set <region-name> console-cmd-on-leave give %player%`   
 
 #### Enable opening doors, trapdoors, chests, hoppers etc.
