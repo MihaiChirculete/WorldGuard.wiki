@@ -1,4 +1,4 @@
-Welcome to the WorldGuard Tutorial (Port of [WorldGuard for Bukkit!](https://github.com/sk89q/WorldGuard))!
+Welcome to the WorldGuard Tutorial 
 Here you'll find how you can make use of this feature-rich plugin.
 
 WorldGuard lets you and players guard areas of land against griefers and undesirables, as well as tweak and disable various gameplay features of Minecraft (PocketMine in general).
